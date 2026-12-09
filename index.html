@@ -76,6 +76,29 @@
     @media (max-width: 768px) {
       .footer-grid { grid-template-columns: 1fr; }
     }
+	
+	
+	/* ▼▼▼ 影片區塊 ▼▼▼ */
+    .video-box { 
+        background: #000; 
+        border-radius: 8px; 
+        overflow: hidden; 
+        display: flex; 
+        align-items: center; 
+        justify-content: center;
+    }
+    .video-box video { 
+        width: 100%; 
+        height: auto; 
+        display: block; 
+    }
+    .spec-text h3 { 
+        margin: 0 0 12px; 
+        color: #0056b3; 
+        font-size: 1.15em; 
+    }
+    .spec-text p { margin: 0 0 10px; }
+    /* ▲▲▲ 影片區塊 ▲▲▲ */
 
 </style>
 </head>
@@ -227,6 +250,39 @@
 			</div>
 		  </div>
 		</section>		
+    <!-- ===== 新增：運作動畫 + 說明 ===== -->
+    <section>
+        <h2>Piping Animation</h2>
+        <div class="grid-2">
+            <!-- 左側：無限循環影片 -->
+            <div class="video-box">
+                <video autoplay loop muted playsinline poster="images/配管.mp4">
+                    <source src="images/配管.mp4" type="video/mp4">
+                    <source src="images/配管.webm" type="video/webm">
+                    您的瀏覽器不支援影片標籤，請<a href="images/unit-operation.mp4">下載觀看</a>。
+                </video>
+            </div>
+
+            <!-- 右側：說明文字 -->
+            <div class="card spec-text">
+                <h3>Piping Assembly</h3>
+                <p>When the scanning infrared detector senses a flame, the unit control panel locks the position and drives the rotating nozzle to the fire source within seconds.</p>
+                <ul class="features">
+                    <li>The piping assembly located behind the water monitor</li>
+                    <li>receives signals from the control panel</li>
+                    <li>can be activated manually in an emergency</li>
+                    <li>and allows for bypass testing during maintenance</li>
+
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; font-size:.85em; color:#666; margin-top:10px;">
+            * Animation loops continuously for illustration.
+        </p>
+    </section>
+    <!-- ===== 新增結束 ===== -->
+
+
 
 	
     <section>
